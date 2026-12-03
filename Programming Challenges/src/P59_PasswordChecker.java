@@ -10,6 +10,7 @@ class P59_PasswordChecker {
             password = input.next();
         } while (!isValidPassword(password));
         System.out.println("Thanks for entering a valid password");
+        input.close();
     }
 
     public static boolean isValidPassword(String password) {

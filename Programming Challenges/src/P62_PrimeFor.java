@@ -8,6 +8,7 @@ class P62_PrimeFor {
         int num = input.nextInt();
         System.out.println("Your number is " +
                 (isPrime(num) ? "Prime" : "Not Prime"));
+        input.close();
     }
 
     public static boolean isPrime(int num) {

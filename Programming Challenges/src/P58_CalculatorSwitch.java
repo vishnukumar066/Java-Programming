@@ -20,5 +20,6 @@ class P58_CalculatorSwitch {
         };
 
         System.out.println("Your answer is: " + result);
+        input.close();
     }
 }

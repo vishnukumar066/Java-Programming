@@ -8,6 +8,7 @@ class P57_MonthSwitch {
         int monthNum = input.nextInt();
         String monthName = getMonthName(monthNum);
         System.out.println("Your month name is: " + monthName);
+        input.close();
     }
 
     public static String getMonthName(int monthNum) {

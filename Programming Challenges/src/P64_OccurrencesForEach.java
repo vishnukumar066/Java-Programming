@@ -9,6 +9,7 @@ class P64_OccurrencesForEach {
         int element = input.nextInt();
         int occ = countOccurrences(nums, element);
         System.out.println("Your element was found: " + occ + " times.");
+        input.close();
     }
 
     public static int countOccurrences(int[] nums, int element) {
